@@ -11,7 +11,7 @@
     "soft": "#EAF5FD"
   },
   "tagline": "看燈、吃壽司、滑雪、開雪路",
-  "summary": "3/9 飛札幌，先逛札幌和小樽兩天；3/11 開車經旭川進富良野，和朋友去美瑛看雪、一起滑雪；3/14 順路逛 Outlet 回札幌看夜景，3/15 中午飛回台灣。",
+  "summary": "3/9 飛札幌，先逛北大、場外市場和小樽；3/11 開車經旭川進富良野，和朋友去美瑛看雪、一起滑雪；3/14 順路逛 Outlet 回札幌看夜景，3/15 中午飛回台灣。",
   "dates": {
     "out": "3/9",
     "back": "3/15",
@@ -111,11 +111,11 @@
       "day": 1,
       "date": "3/9",
       "weekday": "二",
-      "title": "飛去札幌",
+      "title": "飛札幌＋北大",
       "area": "台中→桃園→新千歲→札幌",
       "drive_km": null,
       "drive_time": null,
-      "summary": "凌晨搭客運去桃園，早班機飛札幌；下午先進飯店休息，晚上看燈、吃湯咖哩。",
+      "summary": "凌晨搭客運去桃園，早班機飛札幌；下午放行李後逛雪地裡的北大，晚上吃湯咖哩、看燈。",
       "stops": [
         {
           "time": "01:00",
@@ -227,33 +227,33 @@
           "links": []
         },
         {
-          "time": "16:45",
-          "name": "白色戀人公園 50 週年點燈",
+          "time": "15:15",
+          "name": "北海道大學散步",
           "kind": "sight",
-          "stay_min": 90,
-          "desc": "歐式庭園整片點燈，中庭免費進。每天 16:00–19:00，今年到 3/31。有 50 週年限定冰淇淋。",
-          "price_for2_twd": 241,
+          "stay_min": 120,
+          "desc": "從正門走到古河講堂、克拉克像、農學部，最後看綜合博物館。校園和博物館都免費。",
+          "price_for2_twd": 174,
           "booking": "免預約",
           "booking_url": "",
-          "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E3%81%84%E6%81%8B%E4%BA%BA%E3%83%91%E3%83%BC%E3%82%AF%20%E6%9C%AD%E5%B9%8C",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E9%81%93%E5%A4%A7%E5%AD%A6%20%E6%AD%A3%E9%96%80%20%E6%9C%AD%E5%B9%8C",
           "site_url": "",
           "address": "",
-          "tip": "日落約 17:40，天黑後最好看；價格是地鐵車資",
+          "tip": "博物館 10:00–17:00、週一休，先看博物館再逛校園；價格是地鐵車資",
           "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shiroi_Koibito_Park_20260703k.jpg?width=1200",
-            "credit": "掬茶（Wikimedia Commons）",
-            "license": "CC BY-SA 4.0"
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Main_Street_of_Hokkaido_University_in_winter.jpg?width=1200",
+            "credit": "ノボホショコロトソ（Wikimedia Commons）",
+            "license": "CC BY 4.0"
           },
           "links": [
             {
               "type": "blog",
-              "title": "點燈介紹（Threads）",
-              "url": "https://www.threads.com/share/BALbogmN7r"
+              "title": "北大散步路線",
+              "url": "https://www.sapporo.travel/gourmet/feature/hokudai-course/"
             }
           ]
         },
         {
-          "time": "18:45",
+          "time": "17:45",
           "name": "SOUPCURRY GARAKU 札幌本店（湯咖哩）",
           "kind": "food",
           "stay_min": 60,
@@ -284,7 +284,7 @@
           ]
         },
         {
-          "time": "19:45",
+          "time": "19:00",
           "name": "南一條通白色燈樹節＋狸小路",
           "kind": "sight",
           "stay_min": 60,
@@ -320,25 +320,25 @@
       "day": 2,
       "date": "3/10",
       "weekday": "三",
-      "title": "北大＋小樽",
-      "area": "場外市場→北大→小樽",
+      "title": "場外市場＋小樽",
+      "area": "場外市場→小樽",
       "drive_km": null,
       "drive_time": null,
-      "summary": "早上海鮮丼配雪地校園，中午搭火車去小樽，走堺町通、看運河點燈、吃握壽司，晚上回札幌。",
+      "summary": "早上吃海鮮丼、逛市場，中午搭火車去小樽，走堺町通、看運河點燈、吃握壽司，晚上回札幌。",
       "stops": [
         {
-          "time": "08:00",
-          "name": "北のグルメ亭（場外市場早餐）",
+          "time": "08:30",
+          "name": "北のグルメ（場外市場早餐）",
           "kind": "food",
           "stay_min": 60,
-          "desc": "札幌場外市場裡的海鮮食堂，海鮮丼 ¥2,000–4,500。7:00–15:00，最後點餐 14:30，沒有公休。",
+          "desc": "場外市場的海鮮店，1 樓就是餐廳。海鮮丼約 ¥3,270、鮭魚卵丼約 ¥2,720。7:00–15:00，最後點餐 14:30。",
           "price_for2_twd": 1245,
           "booking": "免預約",
           "booking_url": "",
-          "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E9%AE%AE%E9%A3%9F%E5%A0%82%20%E5%8C%97%E3%81%AE%E3%82%B0%E3%83%AB%E3%83%A1%E4%BA%AD%20%E6%9C%AD%E5%B9%8C",
+          "map_url": "https://www.google.com/maps/place/Kitano+Gurume/@43.0707005,141.3200445,17z/data=!3m1!4b1!4m6!3m5!1s0x5f0b29b1be535061:0xe724136f4af6a520!8m2!3d43.0707005!4d141.3200445!16s%2Fg%2F1jkxnrdsb",
           "site_url": "",
           "address": "札幌市中央區 場外市場",
-          "tip": "07:35 從飯店出門，地鐵東西線到二十四軒再走 7 分",
+          "tip": "08:05 從飯店出門，地鐵東西線到二十四軒再走 7 分",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9C%AD%E5%B9%8C%E5%A0%B4%E5%A4%96%E5%B8%82%E5%A0%B4_-_panoramio.jpg?width=1200",
             "credit": "Toshihiro Matsui（Wikimedia Commons）",
@@ -354,32 +354,22 @@
         },
         {
           "time": "09:30",
-          "name": "北海道大學散步",
-          "kind": "sight",
-          "stay_min": 130,
-          "desc": "克拉克像、農學部舊館、綜合博物館（免費，週一休）。再去北大マルシェ喝北大牛奶、吃點心。",
-          "price_for2_twd": 0,
+          "name": "逛札幌場外市場",
+          "kind": "shop",
+          "stay_min": 45,
+          "desc": "海鮮、哈密瓜、乾貨一整條街。想喝北大牛奶，可以繞去北大マルシェ。",
+          "price_for2_twd": null,
           "booking": "免預約",
           "booking_url": "",
-          "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E9%81%93%E5%A4%A7%E5%AD%A6%20%E6%AD%A3%E9%96%80%20%E6%9C%AD%E5%B9%8C",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AD%E5%B9%8C%E5%A0%B4%E5%A4%96%E5%B8%82%E5%A0%B4",
           "site_url": "",
           "address": "",
-          "tip": "場外市場搭計程車約 10 分；北大マルシェ冬季 10:00–17:00，週二休",
-          "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Main_Street_of_Hokkaido_University_in_winter.jpg?width=1200",
-            "credit": "ノボホショコロトソ（Wikimedia Commons）",
-            "license": "CC BY 4.0"
-          },
-          "links": [
-            {
-              "type": "blog",
-              "title": "北大散步路線",
-              "url": "https://www.sapporo.travel/gourmet/feature/hokudai-course/"
-            }
-          ]
+          "tip": "北大マルシェ 冬季 10:00–17:00、週二休，札幌站走路約 10 分",
+          "photo": null,
+          "links": []
         },
         {
-          "time": "12:00",
+          "time": "11:00",
           "name": "JR 札幌→小樽",
           "kind": "transport",
           "stay_min": 40,
@@ -405,7 +395,7 @@
           ]
         },
         {
-          "time": "13:00",
+          "time": "12:00",
           "name": "若鶏時代なると 本店（午餐）",
           "kind": "food",
           "stay_min": 60,
@@ -427,10 +417,10 @@
           ]
         },
         {
-          "time": "14:00",
+          "time": "13:15",
           "name": "堺町通：音樂盒堂、北菓樓、LeTAO",
           "kind": "shop",
-          "stay_min": 160,
+          "stay_min": 210,
           "desc": "一條街逛完小樽老房子和甜點。音樂盒堂 9:00–18:00，門口蒸汽鐘每 15 分鐘響一次。",
           "price_for2_twd": null,
           "booking": "免預約",
@@ -484,7 +474,7 @@
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%AD%9A%E7%9C%9F%20%E5%B0%8F%E6%A8%BD%E5%B8%82%E7%A8%B2%E7%A9%822-5-11",
           "site_url": "",
           "address": "小樽市稻穗 2-5-11",
-          "tip": "不收信用卡，可用 PayPay；訂位電話 0134-29-0259。影片裡的宝すし週三公休",
+          "tip": "不收信用卡，可用 PayPay；訂位電話 0134-29-0259",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kaiten_zushi_plates_by_june29_in_Otaru%2C_Hokkaido.jpg?width=1200",
             "credit": "june29（Wikimedia Commons）",
@@ -695,14 +685,34 @@
       "day": 4,
       "date": "3/12",
       "weekday": "五",
-      "title": "美瑛雪景一日",
+      "title": "美瑛樹景、瀑布、青池",
       "area": "富良野→美瑛→富良野",
       "drive_km": 120,
-      "drive_time": "全日約 3 小時",
-      "summary": "載朋友一起去美瑛，吃炸蝦丼、看雪原上的樹、白鬚瀑布，等青池點燈再回富良野吃壽司。",
+      "drive_time": "全日約 3.5 小時",
+      "summary": "09:30 載朋友出發。吃炸蝦丼、一路看五個樹景、去四季彩之丘玩雪，看瀑布、泡湯，等青池點燈再回富良野吃壽司。",
       "stops": [
         {
-          "time": "10:40",
+          "time": "10:20",
+          "name": "道の駅びえい「丘のくら」",
+          "kind": "shop",
+          "stay_min": 30,
+          "desc": "美瑛站旁的石造倉庫，買牛奶和零食。9:00–17:00，無休。",
+          "price_for2_twd": null,
+          "booking": "免預約",
+          "booking_url": "",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%81%93%E3%81%AE%E9%A7%85%E3%81%B3%E3%81%88%E3%81%84%20%E4%B8%98%E3%81%AE%E3%81%8F%E3%82%89",
+          "site_url": "",
+          "address": "",
+          "tip": "看樹的路上幾乎沒有廁所，先在這裡上",
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Michinoeki_Biei_Okanokura_Biei_Hokkaido_Japan01bs5.jpg?width=1200",
+            "credit": "663highland（Wikimedia Commons）",
+            "license": "CC BY 2.5"
+          },
+          "links": []
+        },
+        {
+          "time": "10:50",
           "name": "純平 炸蝦丼（午餐）",
           "kind": "food",
           "stay_min": 70,
@@ -713,7 +723,7 @@
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B4%8B%E9%A3%9F%E3%81%A8Cafe%E3%81%98%E3%82%85%E3%82%93%E3%81%BA%E3%81%84%20%E5%8C%97%E6%B5%B7%E9%81%93%E4%B8%8A%E5%B7%9D%E9%83%A1%E7%BE%8E%E7%91%9B%E7%94%BA%E6%9C%AC%E7%94%BA4%E4%B8%81%E7%9B%AE4-10",
           "site_url": "https://www.instagram.com/biei_junpei/",
           "address": "北海道上川郡美瑛町本町 4-4-10",
-          "tip": "只收現金；09:30 從飯店出發，開約 50 分",
+          "tip": "只收現金；11:00 開門，先排隊",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rice_bowl_topped_with_shrimp_tempura_%288281030764%29.jpg?width=1200",
             "credit": "pelican from Tokyo, Japan（Wikimedia Commons）",
@@ -733,15 +743,15 @@
           ]
         },
         {
-          "time": "12:00",
-          "name": "拼布之路：Ken & Mary、七星、聖誕樹",
+          "time": "12:10",
+          "name": "Ken & Mary 之樹",
           "kind": "sight",
-          "stay_min": 90,
-          "desc": "白色丘陵配一棵大樹，冬天最乾淨。樹和樹之間開車 5–10 分。",
+          "stay_min": 25,
+          "desc": "雪地裡一棵高高的白楊樹，是老汽車廣告的場景。",
           "price_for2_twd": null,
           "booking": "免預約",
           "booking_url": "",
-          "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B1%E3%83%B3%E3%81%A8%E3%83%A1%E3%83%AA%E3%83%BC%E3%81%AE%E6%9C%A8%20%E5%8C%97%E6%B5%B7%E9%81%93%E4%B8%8A%E5%B7%9D%E9%83%A1%E7%BE%8E%E7%91%9B%E7%94%BA%E5%A4%A7%E4%B9%85%E4%BF%9D%E5%8D%94%E7%94%9F",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%B1%E3%83%B3%E3%81%A8%E3%83%A1%E3%83%AA%E3%83%BC%E3%81%AE%E6%9C%A8",
           "site_url": "https://www.biei-hokkaido.jp/",
           "address": "北海道上川郡美瑛町大久保協生",
           "tip": "只能在路邊拍，田是私人土地，不要走進去",
@@ -769,40 +779,115 @@
           ]
         },
         {
-          "time": "14:00",
-          "name": "四季彩之丘雪地",
+          "time": "12:45",
+          "name": "七星之樹＋親子之樹",
+          "kind": "sight",
+          "stay_min": 20,
+          "desc": "七星是印在香菸包裝上的大樹，可以近看；親子之樹是三棵靠在一起，從路邊遠看。",
+          "price_for2_twd": null,
+          "booking": "免預約",
+          "booking_url": "",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%BB%E3%83%96%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%81%AE%E6%9C%A8",
+          "site_url": "",
+          "address": "",
+          "tip": "從 Ken & Mary 開約 7 分",
+          "photo": null,
+          "links": []
+        },
+        {
+          "time": "13:15",
+          "name": "Mild Seven 之丘",
+          "kind": "sight",
+          "stay_min": 20,
+          "desc": "雪丘上站著一排樹，線條很乾淨。",
+          "price_for2_twd": null,
+          "booking": "免預約",
+          "booking_url": "",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%9E%E3%82%A4%E3%83%AB%E3%83%89%E3%82%BB%E3%83%96%E3%83%B3%E3%81%AE%E4%B8%98",
+          "site_url": "",
+          "address": "",
+          "tip": "私人農地，只在路邊拍；開約 8 分",
+          "photo": null,
+          "links": []
+        },
+        {
+          "time": "13:55",
+          "name": "聖誕樹之樹",
+          "kind": "sight",
+          "stay_min": 25,
+          "desc": "雪原中間一棵孤零零的樹，美瑛冬天最有名的畫面。",
+          "price_for2_twd": null,
+          "booking": "免預約",
+          "booking_url": "",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%84%E3%83%AA%E3%83%BC%E3%81%AE%E6%9C%A8%20%E7%BE%8E%E7%91%9B",
+          "site_url": "",
+          "address": "",
+          "tip": "從美馬牛站方向單行進去，車停 T 字路口前排一列，樹前面用走的；沒有廁所",
+          "photo": null,
+          "links": [
+            {
+              "type": "official",
+              "title": "觀光協會的規定",
+              "url": "https://www.biei-hokkaido.jp/ja/28093"
+            },
+            {
+              "type": "official",
+              "title": "即時人潮",
+              "url": "https://biei-konzatsu.jp/"
+            }
+          ]
+        },
+        {
+          "time": "14:25",
+          "name": "新榮之丘展望公園",
+          "kind": "sight",
+          "stay_min": 15,
+          "desc": "高處看十勝岳連峰和整片雪丘。",
+          "price_for2_twd": null,
+          "booking": "免預約",
+          "booking_url": "",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E6%A0%84%E3%81%AE%E4%B8%98%E5%B1%95%E6%9C%9B%E5%85%AC%E5%9C%92",
+          "site_url": "",
+          "address": "",
+          "tip": "天氣好才停，陰天可以跳過",
+          "photo": null,
+          "links": []
+        },
+        {
+          "time": "14:50",
+          "name": "四季彩之丘：羊駝和雪盆",
           "kind": "sight",
           "stay_min": 60,
-          "desc": "一整片雪原，看雪景、拍照。",
-          "price_for2_twd": null,
+          "desc": "整片雪原可以玩雪盆、看羊駝、吃牛奶霜淇淋。3 月 9:10–17:00，羊駝到 16:30。",
+          "price_for2_twd": 311,
           "booking": "免預約",
           "booking_url": "",
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%9B%9B%E5%AD%A3%E5%BD%A9%E3%81%AE%E4%B8%98%20%E7%BE%8E%E7%91%9B",
           "site_url": "",
           "address": "",
-          "tip": "從拼布之路開約 20 分",
+          "tip": "羊駝 ¥500／人、雪盆 ¥500／台；餐廳最後點餐 15:00",
           "photo": null,
           "links": [
             {
               "type": "official",
-              "title": "美瑛觀光協會",
-              "url": "https://www.biei-hokkaido.jp/"
+              "title": "冬季官網",
+              "url": "https://www.shikisainooka.jp/winter/"
             }
           ]
         },
         {
-          "time": "15:30",
+          "time": "16:15",
           "name": "白鬚瀑布",
           "kind": "sight",
-          "stay_min": 30,
-          "desc": "站在橋上看瀑布從岩壁流進藍色河水，冬天兩旁全是雪。看完在白金溫泉休息。",
+          "stay_min": 25,
+          "desc": "站在橋上看瀑布從岩壁流進藍色河水，冬天兩旁全是雪。",
           "price_for2_twd": 0,
           "booking": "免預約",
           "booking_url": "",
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E3%81%B2%E3%81%92%E3%81%AE%E6%BB%9D%20%E7%BE%8E%E7%91%9B",
           "site_url": "https://www.biei-hokkaido.jp/ja/shirogane-blue-pond/",
           "address": "北海道上川郡美瑛町白金",
-          "tip": "白金溫泉可以泡日歸溫泉，等青池點燈",
+          "tip": "停白金觀光中心前的免費停車場；橋面會結冰",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shirogane_Blue_Pond_by_night%2C_April_2023_02.jpg?width=1200",
             "credit": "Calistemon（Wikimedia Commons）",
@@ -827,18 +912,44 @@
           ]
         },
         {
+          "time": "16:45",
+          "name": "白金溫泉泡湯（杖忘れの湯）",
+          "kind": "activity",
+          "stay_min": 65,
+          "desc": "瀑布旁的日歸溫泉，邊泡邊等青池點燈。¥800／人，11:00–17:00 受理，週二、三休。",
+          "price_for2_twd": 332,
+          "booking": "免預約",
+          "booking_url": "",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9D%96%E5%BF%98%E3%82%8C%E3%81%AE%E6%B9%AF%20%E7%99%BD%E9%87%91%E6%B8%A9%E6%B3%89",
+          "site_url": "",
+          "address": "",
+          "tip": "自己帶毛巾；來不及就去 Park Hills 飯店，¥1,530／人，開到 21:00",
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shirogane_Onsen_-_panoramio_%283%29.jpg?width=1200",
+            "credit": "Kenneth Lee Sutherland（Wikimedia Commons）",
+            "license": "CC BY 3.0"
+          },
+          "links": [
+            {
+              "type": "blog",
+              "title": "白金溫泉介紹",
+              "url": "https://biei-info.jp/shirogane-onsen/"
+            }
+          ]
+        },
+        {
           "time": "18:00",
           "name": "青池點燈",
           "kind": "night",
-          "stay_min": 30,
+          "stay_min": 40,
           "desc": "3 月每天 18:00–21:00 點燈，免費。冬天池面結冰積雪，看的是燈光打在枯木上。",
-          "price_for2_twd": 0,
+          "price_for2_twd": 208,
           "booking": "免預約",
           "booking_url": "",
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E9%9D%92%E3%81%84%E6%B1%A0%20%E7%BE%8E%E7%91%9B",
           "site_url": "",
           "address": "",
-          "tip": "天氣太差會停，出發前看官網",
+          "tip": "進去免費，停車一台 ¥1,000；天氣太差會停",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shirogane_Blue_Pond_by_night%2C_April_2023_02.jpg?width=1200",
             "credit": "Calistemon（Wikimedia Commons）",
@@ -853,7 +964,7 @@
           ]
         },
         {
-          "time": "19:20",
+          "time": "19:30",
           "name": "回轉壽司 トピカル（晚餐）",
           "kind": "food",
           "stay_min": 60,
@@ -1253,12 +1364,12 @@
       ]
     },
     {
-      "name": "北のグルメ亭",
+      "name": "北のグルメ",
       "dish": "海鮮丼",
       "price_for2_twd": 1245,
       "area": "場外市場 3/10",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%B5%B7%E9%AE%AE%E9%A3%9F%E5%A0%82%20%E5%8C%97%E3%81%AE%E3%82%B0%E3%83%AB%E3%83%A1%E4%BA%AD%20%E6%9C%AD%E5%B9%8C",
-      "why": "影片推薦的那間，早上 7 點就開",
+      "map_url": "https://www.google.com/maps/place/Kitano+Gurume/@43.0707005,141.3200445,17z/data=!3m1!4b1!4m6!3m5!1s0x5f0b29b1be535061:0xe724136f4af6a520!8m2!3d43.0707005!4d141.3200445!16s%2Fg%2F1jkxnrdsb",
+      "why": "場外市場裡，早上 7 點就開",
       "source": "",
       "photo": {
         "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9C%AD%E5%B9%8C%E5%A0%B4%E5%A4%96%E5%B8%82%E5%A0%B4_-_panoramio.jpg?width=1200",
@@ -1559,16 +1670,16 @@
       18220
     ],
     "transport_for2": [
-      16787,
-      16787
+      16928,
+      16928
     ],
     "activities_for2": [
-      13149,
-      19167
+      13792,
+      19810
     ],
     "total_for2": [
-      101002,
-      107020
+      101786,
+      107804
     ],
     "note": "依 12/11 的行程試算表，¥1≈NT$0.2075。低的數字是 3/14 早上不滑雪（省雪票和雪具約 NT$6,000）。機票、飯店、租車是實際訂價，吃和門票多是估的；不含購物、伴手禮和旅遊保險。"
   },
@@ -1598,12 +1709,6 @@
       "name": "美瑛青池冬季點燈",
       "note": "3 月每天 18:00–21:00，悪天會停；2025–26 版公告，今年期間待確認",
       "url": "https://www.biei-hokkaido.jp/ja/shirogane-blue-pond/"
-    },
-    {
-      "date": "到 3/31",
-      "name": "白色戀人公園 50 週年點燈",
-      "note": "每天 16:00–19:00，中庭免費",
-      "url": "https://www.threads.com/share/BALbogmN7r"
     }
   ],
   "prep": [
@@ -1650,7 +1755,7 @@
   ],
   "risks": [
     "3/9 凌晨就出門，下午先在飯店睡一下，晚上的點少一個也沒關係。",
-    "3/10 是週三：宝すし和彩繪玻璃館都休，晚餐改魚真。",
+    "3/10 是週三：彩繪玻璃館休，宝すし多數資料也寫週三休，布丁店アンデリス週二、三休，晚餐先排魚真。",
     "3/14 時間最緊：16:30 一定要離開 Outlet，19:00 前要還車。下大雪就不逛，直接回札幌。",
     "企鵝散步要雪夠、沒有禽流感才辦。2026 年 3/13 起就停了；沒辦的話動物園還是有開。",
     "美瑛丘陵路窄，沒除雪的就別開進去，田裡也不能走。",
@@ -1659,16 +1764,16 @@
   "sketch": {
     "days": [
       {
-        "title": "飛去札幌",
+        "title": "飛札幌＋北大",
         "icons": [
           "plane",
-          "lantern",
+          "snow",
           "ramen"
         ],
-        "caption": "白色戀人點燈"
+        "caption": "雪地校園"
       },
       {
-        "title": "北大＋小樽",
+        "title": "市場＋小樽",
         "icons": [
           "seafood",
           "train",
@@ -1688,11 +1793,11 @@
       {
         "title": "美瑛雪景",
         "icons": [
-          "waterfall",
           "camera",
+          "waterfall",
           "car"
         ],
-        "caption": "等青池點燈"
+        "caption": "樹、瀑布、青池"
       },
       {
         "title": "一起滑雪",
@@ -1776,13 +1881,12 @@
     "https://booking.ubus.com.tw/",
     "https://www.new-chitose-airport.jp/ja/",
     "https://www.instagram.com/explore/tags/%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E9%81%93%E5%A0%B4/",
-    "https://www.threads.com/share/BALbogmN7r",
+    "https://www.sapporo.travel/gourmet/feature/hokudai-course/",
     "https://s-garaku.com/",
     "https://www.instagram.com/soupcurry_garaku/",
     "https://www.sapporo.travel/white-illumination/",
     "https://www.visit-hokkaido.jp/event/detail/143",
     "https://gurunavi.com/ja/h055600/rst",
-    "https://www.sapporo.travel/gourmet/feature/hokudai-course/",
     "https://www.jrhokkaido.co.jp/",
     "https://rurubu.jp/andmore/article/17167",
     "https://livejapan.com/ja/in-hokkaido/in-pref-hokkaido/in-otaru/spot-lj0007819/",
@@ -1797,8 +1901,12 @@
     "https://www.instagram.com/biei_junpei/",
     "https://www.trvlogue.com/ja/junpei-biei-restaurant-review",
     "https://www.biei-hokkaido.jp/",
+    "https://www.biei-hokkaido.jp/ja/28093",
+    "https://biei-konzatsu.jp/",
+    "https://www.shikisainooka.jp/winter/",
     "https://www.biei-hokkaido.jp/ja/shirogane-blue-pond/",
     "https://www.instagram.com/bemybiei/",
+    "https://biei-info.jp/shirogane-onsen/",
     "https://www.princehotels.com/en/ski/furano/index.html",
     "https://www.instagram.com/furanoski_official/",
     "https://www.instagram.com/kumagerafurano/",
