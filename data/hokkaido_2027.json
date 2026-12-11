@@ -60,7 +60,7 @@
     ],
     "public": [
       "3/9–3/10 和 3/15 不開車：市區走路、搭地鐵和市電，Suica 都能刷。",
-      "新千歲→Outlet：機場巴士約 33 分、¥1,400／人；Outlet→市區：巴士 100 號約 50 分、¥500／人。",
+      "新千歲→Outlet：國際線搭機場巴士約 27 分、¥1,400／人；Outlet→市區：巴士 100 號約 50 分、¥500／人。",
       "札幌⇄小樽：JR 單程 ¥800／人，快速約 32–46 分。",
       "札幌→新千歲：JR 快速約 37–40 分。"
     ]
@@ -115,7 +115,7 @@
       "area": "台中→桃園→新千歲→北廣島→札幌",
       "drive_km": null,
       "drive_time": null,
-      "summary": "凌晨搭客運去桃園，早班機飛札幌；大行李從機場直送飯店，輕裝去逛三井 Outlet，傍晚搭巴士回市區吃湯咖哩、看燈。",
+      "summary": "凌晨搭客運去桃園，早班機飛札幌；出關直接搭巴士去三井 Outlet，寄行李、吃午餐、慢慢逛，傍晚回市區吃湯咖哩、看燈。",
       "stops": [
         {
           "time": "01:00",
@@ -151,7 +151,7 @@
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8D%83%E6%AD%B2%E6%A9%9F%E5%A0%B4",
           "site_url": "",
           "address": "",
-          "tip": "下飛機後走到國內線約 10 分，先寄行李再吃飯",
+          "tip": "入境、領行李約 1 小時，出關後直接在國際線搭巴士",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EVA_Air_Airbus_A330-300_B-16337_at_Taoyuan_February_2026_2.jpg?width=1200",
             "credit": "4300streetcar（Wikimedia Commons）",
@@ -160,71 +160,18 @@
           "links": []
         },
         {
-          "time": "12:00",
-          "name": "大行李直送飯店（Skyporter）",
-          "kind": "transport",
-          "stay_min": 20,
-          "desc": "國內線 1F 的 Skyporter 櫃台，當天把兩個 29.5 吋箱送到札幌飯店，14:30 前交件，約 18:00 後跟飯店櫃台拿。",
-          "price_for2_twd": 1598,
-          "booking": "需確認",
-          "booking_url": "",
-          "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%20%E5%9B%BD%E5%86%85%E7%B7%9A%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%201F",
-          "site_url": "https://www.hokkaido-airports.com/zh-CHT/new-chitose/service/baggage/baggage-checkroom/",
-          "address": "新千歳空港 國內線 1F，2 號、4 號到達口旁",
-          "tip": "三邊加總超過 160 公分一個 ¥3,850；護照、藥、貴重物品自己背",
-          "photo": null,
-          "links": [
-            {
-              "type": "official",
-              "title": "機場官網：寄放與配送",
-              "url": "https://www.hokkaido-airports.com/zh-CHT/new-chitose/service/baggage/baggage-checkroom/"
-            }
-          ]
-        },
-        {
-          "time": "12:20",
-          "name": "北海道拉麵道場（機場午餐）",
-          "kind": "food",
-          "stay_min": 45,
-          "desc": "國內線 3 樓集合 10 家拉麵店。推薦「らーめん空」的烤玉米味噌拉麵，只有機場吃得到。",
-          "price_for2_twd": 498,
-          "booking": "免預約",
-          "booking_url": "",
-          "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E9%81%93%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E9%81%93%E5%A0%B4%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%20%E5%9B%BD%E5%86%85%E7%B7%9A%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB3F",
-          "site_url": "https://www.new-chitose-airport.jp/ja/",
-          "address": "新千歳空港 國內線航廈 3F",
-          "tip": "寄完行李上 3 樓就到；一人約 ¥1,200",
-          "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hokkaido_Ramen_Dojo_01.jpg?width=1200",
-            "credit": "ノボホショコロトソ（Wikimedia Commons）",
-            "license": "CC BY 4.0"
-          },
-          "links": [
-            {
-              "type": "ig",
-              "title": "#新千歳空港ラーメン道場（IG 標籤頁）",
-              "url": "https://www.instagram.com/explore/tags/%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E9%81%93%E5%A0%B4/"
-            },
-            {
-              "type": "official",
-              "title": "新千歳空港 北海道ラーメン道場",
-              "url": "https://www.new-chitose-airport.jp/ja/"
-            }
-          ]
-        },
-        {
-          "time": "13:10",
+          "time": "12:16",
           "name": "機場巴士到三井 Outlet",
           "kind": "transport",
-          "stay_min": 50,
-          "desc": "國內線 1F 22 號站牌上車，往「札幌都心（福住駅経由）」，約 33 分在「三井アウトレットパーク入口」下車，再走 10 分。",
+          "stay_min": 45,
+          "desc": "國際線航廈 84 號站牌上車，往「札幌都心（福住駅経由）」，大行李放車底。約 27 分在「三井アウトレットパーク入口」下車，拖行李走約 10 分。",
           "price_for2_twd": 581,
           "booking": "免預約",
           "booking_url": "",
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E4%BA%95%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF%E5%85%A5%E5%8F%A3%20%E3%83%90%E3%82%B9%E5%81%9C%20%E5%8C%97%E5%BA%83%E5%B3%B6%E5%B8%82",
           "site_url": "",
           "address": "",
-          "tip": "每人 ¥1,400；13:10、13:25、13:35、13:45 都有車，上車先問有沒有停 Outlet",
+          "tip": "每人 ¥1,400；12:16、12:31、12:46、13:01 都有車，客滿就等下一班。上車先問有沒有停 Outlet",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hokkaido_New_Chitose_Airport13n4272.jpg?width=1200",
             "credit": "663highland（Wikimedia Commons）",
@@ -239,18 +186,40 @@
           ]
         },
         {
+          "time": "13:10",
+          "name": "放行李、美食街午餐",
+          "kind": "food",
+          "stay_min": 50,
+          "desc": "先把兩個 29.5 吋箱放進 1F 大型置物櫃（北入口樓梯後面、中央電梯旁），再去美食街吃午餐，一人約 ¥1,500。",
+          "price_for2_twd": 623,
+          "booking": "免預約",
+          "booking_url": "",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E4%BA%95%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF%20%E6%9C%AD%E5%B9%8C%E5%8C%97%E5%BA%83%E5%B3%B6",
+          "site_url": "https://mitsui-shopping-park.com/mop/sapporo/info/others_info.html",
+          "address": "",
+          "tip": "官網沒寫置物櫃尺寸，出發前先打 011-377-3200 問；放不下就問北入口服務台",
+          "photo": null,
+          "links": [
+            {
+              "type": "official",
+              "title": "Outlet 置物櫃位置",
+              "url": "https://mitsui-shopping-park.com/mop/sapporo/info/others_info.html"
+            }
+          ]
+        },
+        {
           "time": "14:00",
           "name": "三井 Outlet Park 札幌北廣島",
           "kind": "shop",
           "stay_min": 170,
-          "desc": "兩個多小時慢慢逛。店鋪 10:00–20:00，美食街 10:30–21:00。",
+          "desc": "慢慢逛到 16:40，拿行李再去等車。店鋪 10:00–20:00。",
           "price_for2_twd": null,
           "booking": "免預約",
           "booking_url": "",
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E4%BA%95%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF%20%E6%9C%AD%E5%B9%8C%E5%8C%97%E5%BA%83%E5%B3%B6",
           "site_url": "https://mitsui-shopping-park.com/mop/sapporo/",
           "address": "",
-          "tip": "隨身包可放 1F 大型置物櫃，投 ¥100 會退；29.5 吋箱不一定放得下",
+          "tip": "美食街 10:30–21:00",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MITSUI_OUTLET_PARK_Sapporo_Kitahiroshima.jpg?width=1200",
             "credit": "Him56（Wikimedia Commons）",
@@ -263,14 +232,14 @@
           "name": "巴士 100 號回札幌市區",
           "kind": "transport",
           "stay_min": 50,
-          "desc": "Outlet 北入口前上車，約 50 分到市區，南3条或南1条下車走到飯店。",
+          "desc": "Outlet 北入口前上車，約 50 分到市區，南3条或南1条下車走到飯店。這是一般公車，行李放在身邊。",
           "price_for2_twd": 208,
           "booking": "免預約",
           "booking_url": "",
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E4%BA%95%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF%20%E6%9C%AD%E5%B9%8C%E5%8C%97%E5%BA%83%E5%B3%B6",
           "site_url": "",
           "address": "",
-          "tip": "每人 ¥500；整點一班，18:00 最後一班。沒搭到就搭福95 到福住站轉地鐵，到 21:15",
+          "tip": "每人 ¥500；整點一班，18:00 最後一班。太擠或下大雪就改搭計程車，約 ¥6,000–7,000",
           "photo": null,
           "links": [
             {
@@ -285,14 +254,14 @@
           "name": "Bespoke Hotel Sapporo 入住",
           "kind": "stay",
           "stay_min": 30,
-          "desc": "辦入住，跟櫃台拿直送的兩個行李箱。飯店有投幣洗衣機、24 小時櫃台。",
+          "desc": "辦入住、放行李。飯店有投幣洗衣機、24 小時櫃台。",
           "price_for2_twd": null,
           "booking": "免預約",
           "booking_url": "",
           "map_url": "https://www.google.com/maps/search/?api=1&query=Bespoke%20Hotel%20Sapporo%20%E6%9C%AD%E5%B9%8C",
           "site_url": "",
           "address": "",
-          "tip": "行李約 18:00 後到，還沒到就先去吃飯",
+          "tip": "",
           "photo": null,
           "links": []
         },
@@ -1748,20 +1717,20 @@
     "flights_for2": 29970,
     "stay_for2": 23325,
     "food_for2": [
-      17846,
-      17846
+      17971,
+      17971
     ],
     "transport_for2": [
-      18829,
-      18829
+      17231,
+      17231
     ],
     "activities_for2": [
       19810,
       19810
     ],
     "total_for2": [
-      109780,
-      109780
+      108307,
+      108307
     ],
     "note": "依 12/11 的行程試算表，¥1≈NT$0.2075。機票、前兩間飯店和租車是實際訂價，吃、門票和最後一晚飯店是估的；不含購物、伴手禮和旅遊保險。"
   },
@@ -1800,9 +1769,9 @@
       "url": "https://www.agoda.com/zh-tw/vessel-inn-sapporo-nakajima-park/hotel/sapporo-jp.html"
     },
     {
-      "item": "打電話問 Skyporter（080-8761-4859）：飯店送不送、29.5 吋收不收、要不要預約",
+      "item": "打電話問 Outlet（011-377-3200，10:00–18:00）：大型置物櫃放不放得下 29.5 吋箱，放不下能不能寄放",
       "when": "2 月初",
-      "url": "https://www.hokkaido-airports.com/zh-CHT/new-chitose/service/baggage/baggage-checkroom/"
+      "url": "https://mitsui-shopping-park.com/mop/sapporo/info/others_info.html"
     },
     {
       "item": "加購 3/14 雪票（飯店訂單裡加）",
@@ -1852,7 +1821,7 @@
   ],
   "risks": [
     "3/9 凌晨就出門會很累，Outlet 逛累了就搭早一點的整點巴士回飯店。",
-    "行李直送還沒確認飯店能不能收。不行的話：先搭機場巴士回飯店放行李，再搭地鐵到福住站轉巴士去 Outlet。",
+    "Outlet 置物櫃不一定放得下 29.5 吋箱，出發前先打電話問；放不下就兩人輪流顧行李。",
     "3/10 是週三：彩繪玻璃館休，宝すし多數資料也寫週三休，布丁店アンデリス週二、三休，晚餐先排魚真。",
     "3/14 最晚 14:30 一定要離開富良野，19:00 前要還車。下大雪就提早收板。",
     "企鵝散步要雪夠、沒有禽流感才辦。2026 年 3/13 起就停了；沒辦的話動物園還是有開。",
@@ -2013,9 +1982,9 @@
     "https://www.sapporo-jingisukan.info/",
     "https://www.instagram.com/jingisukan_daruma/",
     "https://tabiris.com/?p=61162",
-    "https://www.hokkaido-airports.com/zh-CHT/new-chitose/service/baggage/baggage-checkroom/",
     "https://mitsui-shopping-park.com/mop/sapporo/access/",
-    "https://www.chuo-bus.co.jp/airport/"
+    "https://www.chuo-bus.co.jp/airport/",
+    "https://mitsui-shopping-park.com/mop/sapporo/info/others_info.html"
   ],
   "checked": "2026-12-11"
 }
