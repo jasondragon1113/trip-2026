@@ -11,7 +11,7 @@
     "soft": "#EAF5FD"
   },
   "tagline": "看燈、吃壽司、滑雪、開雪路",
-  "summary": "3/9 飛札幌，先逛北大、場外市場和小樽；3/11 開車經旭川進富良野，和朋友去美瑛看雪、一起滑雪；3/14 順路逛 Outlet 回札幌看夜景，3/15 中午飛回台灣。",
+  "summary": "3/9 飛札幌，先逛 Outlet；3/10 場外市場、北大和小樽；3/11 開車經旭川進富良野，和朋友去美瑛看雪、一起滑雪；3/14 滑完雪開回札幌看夜景，3/15 中午飛回台灣。",
   "dates": {
     "out": "3/9",
     "back": "3/15",
@@ -51,7 +51,7 @@
     },
     "road_notes": [
       "3/11：札幌→旭山動物園走高速約 140 公里、2 小時；旭川→富良野一般道路約 70 公里、1 小時 20 分。",
-      "3/14：富良野→三井 Outlet 約 123 公里、2 小時，雪天抓 2.5 小時；Outlet→Vessel Inn→還車平常約 35 分，雪天抓 1 小時。",
+      "3/14：富良野→札幌約 120 公里、平常約 2 小時 15 分，雪天抓 2 小時 45 分；最晚 14:30 出發。",
       "日落約 17:30–17:45。3/12 看完青池會開約 50 分鐘夜路，慢慢開。",
       "3 月白天融雪、傍晚結冰：下午 4 點後橋面、彎道、陰影處最滑；路面看起來只是濕濕黑黑就當成冰，北海道官方說凍結路面比夏天滑約 10 倍。",
       "靠左開，時速寫 60 就開 50；跟車距離拉長兩倍，不要急煞急打方向。",
@@ -60,7 +60,7 @@
     ],
     "public": [
       "3/9–3/10 和 3/15 不開車：市區走路、搭地鐵和市電，Suica 都能刷。",
-      "新千歲→市區：機場巴士約 70–80 分、¥1,500／人。",
+      "新千歲→Outlet：機場巴士約 33 分、¥1,400／人；Outlet→市區：巴士 100 號約 50 分、¥500／人。",
       "札幌⇄小樽：JR 單程 ¥800／人，快速約 32–46 分。",
       "札幌→新千歲：JR 快速約 37–40 分。"
     ]
@@ -111,11 +111,11 @@
       "day": 1,
       "date": "3/9",
       "weekday": "二",
-      "title": "飛札幌＋北大",
-      "area": "台中→桃園→新千歲→札幌",
+      "title": "飛札幌＋Outlet",
+      "area": "台中→桃園→新千歲→北廣島→札幌",
       "drive_km": null,
       "drive_time": null,
-      "summary": "凌晨搭客運去桃園，早班機飛札幌；下午放行李後逛雪地裡的北大，晚上吃湯咖哩、看燈。",
+      "summary": "凌晨搭客運去桃園，早班機飛札幌；大行李從機場直送飯店，輕裝去逛三井 Outlet，傍晚搭巴士回市區吃湯咖哩、看燈。",
       "stops": [
         {
           "time": "01:00",
@@ -151,7 +151,7 @@
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8D%83%E6%AD%B2%E6%A9%9F%E5%A0%B4",
           "site_url": "",
           "address": "",
-          "tip": "下飛機後走到國內線約 10 分，拉麵道場在國內線 3 樓",
+          "tip": "下飛機後走到國內線約 10 分，先寄行李再吃飯",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EVA_Air_Airbus_A330-300_B-16337_at_Taoyuan_February_2026_2.jpg?width=1200",
             "credit": "4300streetcar（Wikimedia Commons）",
@@ -161,6 +161,28 @@
         },
         {
           "time": "12:00",
+          "name": "大行李直送飯店（Skyporter）",
+          "kind": "transport",
+          "stay_min": 20,
+          "desc": "國內線 1F 的 Skyporter 櫃台，當天把兩個 29.5 吋箱送到札幌飯店，14:30 前交件，約 18:00 後跟飯店櫃台拿。",
+          "price_for2_twd": 1598,
+          "booking": "需確認",
+          "booking_url": "",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%20%E5%9B%BD%E5%86%85%E7%B7%9A%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%201F",
+          "site_url": "https://www.hokkaido-airports.com/zh-CHT/new-chitose/service/baggage/baggage-checkroom/",
+          "address": "新千歳空港 國內線 1F，2 號、4 號到達口旁",
+          "tip": "三邊加總超過 160 公分一個 ¥3,850；護照、藥、貴重物品自己背",
+          "photo": null,
+          "links": [
+            {
+              "type": "official",
+              "title": "機場官網：寄放與配送",
+              "url": "https://www.hokkaido-airports.com/zh-CHT/new-chitose/service/baggage/baggage-checkroom/"
+            }
+          ]
+        },
+        {
+          "time": "12:20",
           "name": "北海道拉麵道場（機場午餐）",
           "kind": "food",
           "stay_min": 45,
@@ -171,7 +193,7 @@
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E9%81%93%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E9%81%93%E5%A0%B4%20%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%20%E5%9B%BD%E5%86%85%E7%B7%9A%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB3F",
           "site_url": "https://www.new-chitose-airport.jp/ja/",
           "address": "新千歳空港 國內線航廈 3F",
-          "tip": "多數店 10:00 前後開；一人約 ¥1,200",
+          "tip": "寄完行李上 3 樓就到；一人約 ¥1,200",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hokkaido_Ramen_Dojo_01.jpg?width=1200",
             "credit": "ノボホショコロトソ（Wikimedia Commons）",
@@ -191,69 +213,91 @@
           ]
         },
         {
-          "time": "13:00",
-          "name": "機場巴士到大通／薄野",
+          "time": "13:10",
+          "name": "機場巴士到三井 Outlet",
           "kind": "transport",
-          "stay_min": 80,
-          "desc": "不用轉車，行李放車底，約 70–80 分到市區，下車走路到飯店。",
-          "price_for2_twd": 623,
+          "stay_min": 50,
+          "desc": "國內線 1F 22 號站牌上車，往「札幌都心（福住駅経由）」，約 33 分在「三井アウトレットパーク入口」下車，再走 10 分。",
+          "price_for2_twd": 581,
           "booking": "免預約",
           "booking_url": "",
-          "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8D%83%E6%AD%B2%E6%A9%9F%E5%A0%B4%20%E5%B7%B4%E5%A3%AB%E4%B9%98%E8%BB%8A%E8%99%95",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E4%BA%95%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF%E5%85%A5%E5%8F%A3%20%E3%83%90%E3%82%B9%E5%81%9C%20%E5%8C%97%E5%BA%83%E5%B3%B6%E5%B8%82",
           "site_url": "",
           "address": "",
-          "tip": "每人 ¥1,500；3 月時刻出發前再看官網",
+          "tip": "每人 ¥1,400；13:10、13:25、13:35、13:45 都有車，上車先問有沒有停 Outlet",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hokkaido_New_Chitose_Airport13n4272.jpg?width=1200",
             "credit": "663highland（Wikimedia Commons）",
             "license": "CC BY 2.5"
           },
+          "links": [
+            {
+              "type": "official",
+              "title": "中央巴士機場線時刻",
+              "url": "https://www.chuo-bus.co.jp/airport/"
+            }
+          ]
+        },
+        {
+          "time": "14:00",
+          "name": "三井 Outlet Park 札幌北廣島",
+          "kind": "shop",
+          "stay_min": 170,
+          "desc": "兩個多小時慢慢逛。店鋪 10:00–20:00，美食街 10:30–21:00。",
+          "price_for2_twd": null,
+          "booking": "免預約",
+          "booking_url": "",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E4%BA%95%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF%20%E6%9C%AD%E5%B9%8C%E5%8C%97%E5%BA%83%E5%B3%B6",
+          "site_url": "https://mitsui-shopping-park.com/mop/sapporo/",
+          "address": "",
+          "tip": "隨身包可放 1F 大型置物櫃，投 ¥100 會退；29.5 吋箱不一定放得下",
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MITSUI_OUTLET_PARK_Sapporo_Kitahiroshima.jpg?width=1200",
+            "credit": "Him56（Wikimedia Commons）",
+            "license": "CC BY-SA 3.0"
+          },
           "links": []
         },
         {
-          "time": "14:30",
+          "time": "17:00",
+          "name": "巴士 100 號回札幌市區",
+          "kind": "transport",
+          "stay_min": 50,
+          "desc": "Outlet 北入口前上車，約 50 分到市區，南3条或南1条下車走到飯店。",
+          "price_for2_twd": 208,
+          "booking": "免預約",
+          "booking_url": "",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E4%BA%95%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF%20%E6%9C%AD%E5%B9%8C%E5%8C%97%E5%BA%83%E5%B3%B6",
+          "site_url": "",
+          "address": "",
+          "tip": "每人 ¥500；整點一班，18:00 最後一班。沒搭到就搭福95 到福住站轉地鐵，到 21:15",
+          "photo": null,
+          "links": [
+            {
+              "type": "official",
+              "title": "Outlet 官網交通與時刻",
+              "url": "https://mitsui-shopping-park.com/mop/sapporo/access/"
+            }
+          ]
+        },
+        {
+          "time": "18:00",
           "name": "Bespoke Hotel Sapporo 入住",
           "kind": "stay",
-          "stay_min": 120,
-          "desc": "放行李、補眠。飯店有投幣洗衣機、24 小時櫃台。",
+          "stay_min": 30,
+          "desc": "辦入住，跟櫃台拿直送的兩個行李箱。飯店有投幣洗衣機、24 小時櫃台。",
           "price_for2_twd": null,
           "booking": "免預約",
           "booking_url": "",
           "map_url": "https://www.google.com/maps/search/?api=1&query=Bespoke%20Hotel%20Sapporo%20%E6%9C%AD%E5%B9%8C",
           "site_url": "",
           "address": "",
-          "tip": "凌晨就出門，下午睡一下再出去",
+          "tip": "行李約 18:00 後到，還沒到就先去吃飯",
           "photo": null,
           "links": []
         },
         {
-          "time": "15:15",
-          "name": "北海道大學散步",
-          "kind": "sight",
-          "stay_min": 120,
-          "desc": "從正門走到古河講堂、克拉克像、農學部，最後看綜合博物館。校園和博物館都免費。",
-          "price_for2_twd": 174,
-          "booking": "免預約",
-          "booking_url": "",
-          "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E9%81%93%E5%A4%A7%E5%AD%A6%20%E6%AD%A3%E9%96%80%20%E6%9C%AD%E5%B9%8C",
-          "site_url": "",
-          "address": "",
-          "tip": "博物館 10:00–17:00、週一休，先看博物館再逛校園；價格是地鐵車資",
-          "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Main_Street_of_Hokkaido_University_in_winter.jpg?width=1200",
-            "credit": "ノボホショコロトソ（Wikimedia Commons）",
-            "license": "CC BY 4.0"
-          },
-          "links": [
-            {
-              "type": "blog",
-              "title": "北大散步路線",
-              "url": "https://www.sapporo.travel/gourmet/feature/hokudai-course/"
-            }
-          ]
-        },
-        {
-          "time": "17:45",
+          "time": "18:30",
           "name": "SOUPCURRY GARAKU 札幌本店（湯咖哩）",
           "kind": "food",
           "stay_min": 60,
@@ -284,7 +328,7 @@
           ]
         },
         {
-          "time": "19:00",
+          "time": "19:45",
           "name": "南一條通白色燈樹節＋狸小路",
           "kind": "sight",
           "stay_min": 60,
@@ -320,14 +364,14 @@
       "day": 2,
       "date": "3/10",
       "weekday": "三",
-      "title": "場外市場＋小樽",
-      "area": "場外市場→小樽",
+      "title": "場外市場＋北大＋小樽",
+      "area": "場外市場→北大→小樽",
       "drive_km": null,
       "drive_time": null,
-      "summary": "早上吃海鮮丼、逛市場，中午搭火車去小樽，走堺町通、看運河點燈、吃握壽司，晚上回札幌。",
+      "summary": "早上吃海鮮丼、逛市場，再去雪地裡的北大；下午搭火車去小樽，逛堺町通、看運河點燈、吃握壽司，晚上回札幌。",
       "stops": [
         {
-          "time": "08:30",
+          "time": "08:00",
           "name": "北のグルメ（場外市場早餐）",
           "kind": "food",
           "stay_min": 60,
@@ -338,7 +382,7 @@
           "map_url": "https://www.google.com/maps/place/Kitano+Gurume/@43.0707005,141.3200445,17z/data=!3m1!4b1!4m6!3m5!1s0x5f0b29b1be535061:0xe724136f4af6a520!8m2!3d43.0707005!4d141.3200445!16s%2Fg%2F1jkxnrdsb",
           "site_url": "",
           "address": "札幌市中央區 場外市場",
-          "tip": "08:05 從飯店出門，地鐵東西線到二十四軒再走 7 分",
+          "tip": "07:35 從飯店出門，地鐵東西線到二十四軒再走 7 分",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9C%AD%E5%B9%8C%E5%A0%B4%E5%A4%96%E5%B8%82%E5%A0%B4_-_panoramio.jpg?width=1200",
             "credit": "Toshihiro Matsui（Wikimedia Commons）",
@@ -353,23 +397,49 @@
           ]
         },
         {
-          "time": "09:30",
+          "time": "09:00",
           "name": "逛札幌場外市場",
           "kind": "shop",
-          "stay_min": 45,
-          "desc": "海鮮、哈密瓜、乾貨一整條街。想喝北大牛奶，可以繞去北大マルシェ。",
+          "stay_min": 40,
+          "desc": "海鮮、哈密瓜、乾貨一整條街。",
           "price_for2_twd": null,
           "booking": "免預約",
           "booking_url": "",
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AD%E5%B9%8C%E5%A0%B4%E5%A4%96%E5%B8%82%E5%A0%B4",
           "site_url": "",
           "address": "",
-          "tip": "北大マルシェ 冬季 10:00–17:00、週二休，札幌站走路約 10 分",
+          "tip": "",
           "photo": null,
           "links": []
         },
         {
-          "time": "11:00",
+          "time": "10:00",
+          "name": "北海道大學散步",
+          "kind": "sight",
+          "stay_min": 110,
+          "desc": "先看綜合博物館，再走農學部、克拉克像、古河講堂到正門。校園和博物館都免費。",
+          "price_for2_twd": 311,
+          "booking": "免預約",
+          "booking_url": "",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E6%B5%B7%E9%81%93%E5%A4%A7%E5%AD%A6%20%E6%AD%A3%E9%96%80%20%E6%9C%AD%E5%B9%8C",
+          "site_url": "",
+          "address": "",
+          "tip": "市場搭計程車約 10 分（價格是車資）；北大マルシェ 10:00 開，可以喝北大牛奶",
+          "photo": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Main_Street_of_Hokkaido_University_in_winter.jpg?width=1200",
+            "credit": "ノボホショコロトソ（Wikimedia Commons）",
+            "license": "CC BY 4.0"
+          },
+          "links": [
+            {
+              "type": "blog",
+              "title": "北大散步路線",
+              "url": "https://www.sapporo.travel/gourmet/feature/hokudai-course/"
+            }
+          ]
+        },
+        {
+          "time": "12:10",
           "name": "JR 札幌→小樽",
           "kind": "transport",
           "stay_min": 40,
@@ -380,7 +450,7 @@
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AD%E5%B9%8C%E9%A7%85",
           "site_url": "",
           "address": "",
-          "tip": "坐右邊看得到海；價格含回程",
+          "tip": "坐右邊看得到海；價格含回程。時間抓大概，3 月看新時刻",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Otaru_Station01s3.jpg?width=1200",
             "credit": "663highland（Wikimedia Commons）",
@@ -395,7 +465,7 @@
           ]
         },
         {
-          "time": "12:00",
+          "time": "13:00",
           "name": "若鶏時代なると 本店（午餐）",
           "kind": "food",
           "stay_min": 60,
@@ -406,7 +476,7 @@
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E8%8B%A5%E9%B6%8F%E6%99%82%E4%BB%A3%E3%81%AA%E3%82%8B%E3%81%A8%20%E6%9C%AC%E5%BA%97%20%E5%B0%8F%E6%A8%BD",
           "site_url": "",
           "address": "",
-          "tip": "從小樽站走路約 10 分",
+          "tip": "宝すし 3/10 有開的話，這餐改吃宝すし（約 ¥8,800／人），なると移到晚餐",
           "photo": null,
           "links": [
             {
@@ -417,10 +487,10 @@
           ]
         },
         {
-          "time": "13:15",
+          "time": "14:10",
           "name": "堺町通：音樂盒堂、北菓樓、LeTAO",
           "kind": "shop",
-          "stay_min": 210,
+          "stay_min": 165,
           "desc": "一條街逛完小樽老房子和甜點。音樂盒堂 9:00–18:00，門口蒸汽鐘每 15 分鐘響一次。",
           "price_for2_twd": null,
           "booking": "免預約",
@@ -1096,18 +1166,18 @@
       "day": 6,
       "date": "3/14",
       "weekday": "日",
-      "title": "滑雪、Outlet、札幌夜景",
-      "area": "富良野→北廣島→札幌",
-      "drive_km": 147,
-      "drive_time": "全日約 3.5 小時",
-      "summary": "早上再滑一下，中午開回札幌，路上逛 Outlet；還車後和朋友上藻岩山看夜景、吃成吉思汗。",
+      "title": "滑雪、札幌夜景",
+      "area": "富良野→札幌",
+      "drive_km": 120,
+      "drive_time": "約 2.5–3 小時",
+      "summary": "早上滑到下午 1 點，吃完午餐直接開回札幌還車；晚上和朋友上藻岩山看夜景、吃成吉思汗。",
       "stops": [
         {
           "time": "08:30",
-          "name": "早上滑 2 小時",
+          "name": "滑雪 4.5 小時",
           "kind": "activity",
-          "stay_min": 135,
-          "desc": "先退房、行李放車上，10:45 收板，11:30 出發。",
+          "stay_min": 270,
+          "desc": "先退房、行李放車上再去滑，13:00 收板還雪具。",
           "price_for2_twd": 6018,
           "booking": "免預約",
           "booking_url": "",
@@ -1123,18 +1193,34 @@
           "links": []
         },
         {
-          "time": "11:30",
-          "name": "開車去三井 Outlet",
+          "time": "13:00",
+          "name": "雪場午餐、換衣服",
+          "kind": "food",
+          "stay_min": 45,
+          "desc": "在雪場或飯店餐廳吃，一人約 ¥1,800。",
+          "price_for2_twd": 747,
+          "booking": "免預約",
+          "booking_url": "",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%AF%8C%E8%89%AF%E9%87%8E%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4",
+          "site_url": "",
+          "address": "",
+          "tip": "",
+          "photo": null,
+          "links": []
+        },
+        {
+          "time": "14:00",
+          "name": "開車回札幌",
           "kind": "transport",
-          "stay_min": 150,
-          "desc": "約 123 公里，平常約 2 小時，雪天抓 2.5 小時。",
+          "stay_min": 165,
+          "desc": "約 120 公里，平常約 2 小時 15 分，雪天抓 2 小時 45 分。先到 Vessel Inn 放行李。",
           "price_for2_twd": null,
           "booking": "免預約",
           "booking_url": "",
-          "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E4%BA%95%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF%20%E6%9C%AD%E5%B9%8C%E5%8C%97%E5%BA%83%E5%B3%B6",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%99%E3%83%83%E3%82%BB%E3%83%AB%E3%82%A4%E3%83%B3%E6%9C%AD%E5%B9%8C%E4%B8%AD%E5%B3%B6%E5%85%AC%E5%9C%92",
           "site_url": "",
           "address": "",
-          "tip": "出發前看路況，山路慢慢開",
+          "tip": "最晚 14:30 一定要走，天黑前下山；出發前看路況",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Doto_Expressway-tomamu%2Cshimukappu-village%2Chokkaido%2Cjapan.JPG?width=1200",
             "credit": "katorisi（Wikimedia Commons）",
@@ -1143,38 +1229,18 @@
           "links": []
         },
         {
-          "time": "14:00",
-          "name": "三井 Outlet Park 札幌北廣島",
-          "kind": "shop",
-          "stay_min": 150,
-          "desc": "先在美食街吃午餐再逛。店鋪 10:00–20:00。",
-          "price_for2_twd": 623,
-          "booking": "免預約",
-          "booking_url": "",
-          "map_url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E4%BA%95%E3%82%A2%E3%82%A6%E3%83%88%E3%83%AC%E3%83%83%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF%20%E6%9C%AD%E5%B9%8C%E5%8C%97%E5%BA%83%E5%B3%B6",
-          "site_url": "",
-          "address": "",
-          "tip": "16:30 一定要走，不然來不及還車",
-          "photo": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/MITSUI_OUTLET_PARK_Sapporo_Kitahiroshima.jpg?width=1200",
-            "credit": "Him56（Wikimedia Commons）",
-            "license": "CC BY-SA 3.0"
-          },
-          "links": []
-        },
-        {
-          "time": "16:30",
-          "name": "放行李、還車",
+          "time": "16:45",
+          "name": "加油、還車",
           "kind": "transport",
-          "stay_min": 75,
-          "desc": "先到 Vessel Inn 卸行李，再去 ORIX 札幌站前還車。開車平常約 35 分，雪天抓 1 小時。",
+          "stay_min": 45,
+          "desc": "Vessel Inn 放好行李，加滿油，再去 ORIX 札幌站前店還車。",
           "price_for2_twd": null,
           "booking": "免預約",
           "booking_url": "",
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AA%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%AB%E3%83%BC%20%E6%9C%AD%E5%B9%8C%E9%A7%85%E5%89%8D%E5%BA%97",
           "site_url": "",
           "address": "",
-          "tip": "還車期限 19:00；先加滿油，還完直接去藻岩山",
+          "tip": "還車期限 19:00，有約 1.5 小時緩衝；還完直接去藻岩山",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Do-O_Expressway_Bibai_Interchange.jpg?width=1200",
             "credit": "Yasu (talk)（Wikimedia Commons）",
@@ -1682,20 +1748,20 @@
     "flights_for2": 29970,
     "stay_for2": 23325,
     "food_for2": [
-      17722,
-      17722
+      17846,
+      17846
     ],
     "transport_for2": [
-      16928,
-      16928
+      18829,
+      18829
     ],
     "activities_for2": [
       19810,
       19810
     ],
     "total_for2": [
-      107755,
-      107755
+      109780,
+      109780
     ],
     "note": "依 12/11 的行程試算表，¥1≈NT$0.2075。機票、前兩間飯店和租車是實際訂價，吃、門票和最後一晚飯店是估的；不含購物、伴手禮和旅遊保險。"
   },
@@ -1732,6 +1798,11 @@
       "item": "訂最後一晚 Vessel Inn（含早餐、可免費取消），訂好再取消原本那間",
       "when": "現在",
       "url": "https://www.agoda.com/zh-tw/vessel-inn-sapporo-nakajima-park/hotel/sapporo-jp.html"
+    },
+    {
+      "item": "打電話問 Skyporter（080-8761-4859）：飯店送不送、29.5 吋收不收、要不要預約",
+      "when": "2 月初",
+      "url": "https://www.hokkaido-airports.com/zh-CHT/new-chitose/service/baggage/baggage-checkroom/"
     },
     {
       "item": "加購 3/14 雪票（飯店訂單裡加）",
@@ -1780,9 +1851,10 @@
     }
   ],
   "risks": [
-    "3/9 凌晨就出門，下午先在飯店睡一下，晚上的點少一個也沒關係。",
+    "3/9 凌晨就出門會很累，Outlet 逛累了就搭早一點的整點巴士回飯店。",
+    "行李直送還沒確認飯店能不能收。不行的話：先搭機場巴士回飯店放行李，再搭地鐵到福住站轉巴士去 Outlet。",
     "3/10 是週三：彩繪玻璃館休，宝すし多數資料也寫週三休，布丁店アンデリス週二、三休，晚餐先排魚真。",
-    "3/14 時間最緊：16:30 一定要離開 Outlet，19:00 前要還車。下大雪就不逛，直接回札幌。",
+    "3/14 最晚 14:30 一定要離開富良野，19:00 前要還車。下大雪就提早收板。",
     "企鵝散步要雪夠、沒有禽流感才辦。2026 年 3/13 起就停了；沒辦的話動物園還是有開。",
     "美瑛丘陵路窄，沒除雪的就別開進去，田裡也不能走。",
     "純平只收現金，身上先準備日幣。"
@@ -1790,16 +1862,16 @@
   "sketch": {
     "days": [
       {
-        "title": "飛札幌＋北大",
+        "title": "飛札幌＋Outlet",
         "icons": [
           "plane",
-          "snow",
+          "shopping",
           "ramen"
         ],
-        "caption": "雪地校園"
+        "caption": "輕裝逛街"
       },
       {
-        "title": "市場＋小樽",
+        "title": "市場北大小樽",
         "icons": [
           "seafood",
           "train",
@@ -1835,9 +1907,9 @@
         "caption": "單板上課"
       },
       {
-        "title": "Outlet＋夜景",
+        "title": "滑雪＋夜景",
         "icons": [
-          "shopping",
+          "ski",
           "car",
           "night"
         ],
@@ -1940,7 +2012,10 @@
     "https://mt-moiwa.jp/",
     "https://www.sapporo-jingisukan.info/",
     "https://www.instagram.com/jingisukan_daruma/",
-    "https://tabiris.com/?p=61162"
+    "https://tabiris.com/?p=61162",
+    "https://www.hokkaido-airports.com/zh-CHT/new-chitose/service/baggage/baggage-checkroom/",
+    "https://mitsui-shopping-park.com/mop/sapporo/access/",
+    "https://www.chuo-bus.co.jp/airport/"
   ],
   "checked": "2026-12-11"
 }
