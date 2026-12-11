@@ -335,7 +335,7 @@ const isDirect = f => f.kind !== 'transfer' && ((/直飛/.test(f.airline||'') &&
 const minF = (D.flights||[]).filter(f => f.price_pp_twd && isDirect(f)).sort((a,b) => a.price_pp_twd - b.price_pp_twd)[0];
 document.getElementById('stats').innerHTML = `
   <div class="stat"><b>${(D.days||[]).length}</b><span>天</span></div>
-  <div class="stat"><b>${b.total_for2 ? wan(b.total_for2[0]) + '–' + wan(b.total_for2[1]) : '–'}</b><span>萬・兩人全包</span></div>
+  <div class="stat"><b>${b.total_for2 ? (wan(b.total_for2[0]) === wan(b.total_for2[1]) ? wan(b.total_for2[0]) : wan(b.total_for2[0]) + '–' + wan(b.total_for2[1])) : '–'}</b><span>萬・兩人全包</span></div>
   <div class="stat"><b>${minF ? Math.round(minF.price_pp_twd/1000) + 'K' : '–'}</b><span>直飛每人・${minF ? (minF.from === 'RMQ' ? '台中' : '桃園') + '出發' : ''}</span></div>`;
 
 // sketch scroll: per-day photo polaroids (fallback to icons)
@@ -418,7 +418,7 @@ document.getElementById('fungrid').innerHTML = (D.challenges||[]).map(f => `<div
 // budget
 (function(){
   const rows = [['機票（兩人）', [b.flights_for2, b.flights_for2]], ['住宿', [b.stay_for2, b.stay_for2]], ['吃', b.food_for2], ['交通', b.transport_for2], ['活動／門票', b.activities_for2]];
-  document.getElementById('btable').innerHTML = rows.map(([k,v]) => `<tr><td>${k}</td><td class="r">${v && v[0] != null ? (v[0] === v[1] ? twd(v[0]) : rng(v)) : '待確認'}</td></tr>`).join('') + `<tr class="total"><td>合計</td><td class="r">${b.total_for2 ? rng(b.total_for2) : '待確認'}</td></tr>`;
+  document.getElementById('btable').innerHTML = rows.map(([k,v]) => `<tr><td>${k}</td><td class="r">${v && v[0] != null ? (v[0] === v[1] ? twd(v[0]) : rng(v)) : '待確認'}</td></tr>`).join('') + `<tr class="total"><td>合計</td><td class="r">${b.total_for2 ? (b.total_for2[0] === b.total_for2[1] ? twd(b.total_for2[0]) : rng(b.total_for2)) : '待確認'}</td></tr>`;
   const mid = v => v ? ((v[0]||0) + (v[1]||v[0]||0)) / 2 : 0;
   const tot = rows.reduce((a,[,v]) => a + mid(v), 0) || 1;
   document.getElementById('pie').innerHTML = rows.map(([k,v]) => `<div class="row"><span>${k}</span><div class="bar"><i style="width:${(mid(v)/tot*100).toFixed(1)}%"></i></div><span class="num" style="text-align:right">${Math.round(mid(v)/tot*100)}%</span></div>`).join('');

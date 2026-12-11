@@ -16,7 +16,7 @@
     "out": "3/9",
     "back": "3/15",
     "nights": 6,
-    "why": "機票、三間飯店、租車都訂好了。3/14 是札幌白色燈樹節最後一天。"
+    "why": "機票、租車和前兩間飯店都訂好了。3/14 是札幌白色燈樹節最後一天。"
   },
   "flights": [
     {
@@ -51,7 +51,7 @@
     },
     "road_notes": [
       "3/11：札幌→旭山動物園走高速約 140 公里、2 小時；旭川→富良野一般道路約 70 公里、1 小時 20 分。",
-      "3/14：富良野→三井 Outlet 約 123 公里、2 小時，雪天抓 2.5 小時；Outlet→La'Gent→還車共約 1 小時。",
+      "3/14：富良野→三井 Outlet 約 123 公里、2 小時，雪天抓 2.5 小時；Outlet→Vessel Inn→還車平常約 35 分，雪天抓 1 小時。",
       "日落約 17:30–17:45。3/12 看完青池會開約 50 分鐘夜路，慢慢開。",
       "3 月白天融雪、傍晚結冰：下午 4 點後橋面、彎道、陰影處最滑；路面看起來只是濕濕黑黑就當成冰，北海道官方說凍結路面比夏天滑約 10 倍。",
       "靠左開，時速寫 60 就開 50；跟車距離拉長兩倍，不要急煞急打方向。",
@@ -93,14 +93,14 @@
       "note": ""
     },
     {
-      "name": "La'Gent Stay Sapporo Odori",
-      "area": "札幌 大通，3/14–3/15",
+      "name": "Vessel Inn 札幌中島公園",
+      "area": "札幌 中島公園，3/14–3/15",
       "nights": 1,
-      "price_night_for2_twd": 3233,
-      "availability": "已訂",
-      "url": "",
-      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%BB%E3%82%B8%E3%82%A7%E3%83%B3%E3%83%88%E3%83%BB%E3%82%B9%E3%83%86%E3%82%A4%E6%9C%AD%E5%B9%8C%E5%A4%A7%E9%80%9A",
-      "why": "3 樓大浴場（15:00–25:00、6:00–9:30），早上出門前還能泡。15:00 入住、11:00 退房。",
+      "price_night_for2_twd": 3682,
+      "availability": "待訂",
+      "url": "https://www.agoda.com/zh-tw/vessel-inn-sapporo-nakajima-park/hotel/sapporo-jp.html",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%99%E3%83%83%E3%82%BB%E3%83%AB%E3%82%A4%E3%83%B3%E6%9C%AD%E5%B9%8C%E4%B8%AD%E5%B3%B6%E5%85%AC%E5%9C%92",
+      "why": "為了早餐選的：海鮮丼自己配、鮭魚卵吃到飽。地鐵中島公園站走路 1–2 分，14:00 入住、11:00 退房。",
       "photo": null,
       "links": [],
       "note": ""
@@ -1114,7 +1114,7 @@
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E5%AF%8C%E8%89%AF%E9%87%8E%E3%82%B9%E3%82%AD%E3%83%BC%E5%A0%B4",
           "site_url": "",
           "address": "",
-          "tip": "不滑的話可省約 NT$6,000，Outlet 也能多逛 1.5 小時",
+          "tip": "雪票在飯店訂單加購，會員價 ¥6,500／人",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Furano_Snow_Resort_view3.JPG?width=1200",
             "credit": "wakimasa（Wikimedia Commons）",
@@ -1167,14 +1167,14 @@
           "name": "放行李、還車",
           "kind": "transport",
           "stay_min": 75,
-          "desc": "先到 La'Gent 卸行李，再去 ORIX 札幌站前還車。開車共約 1 小時。",
+          "desc": "先到 Vessel Inn 卸行李，再去 ORIX 札幌站前還車。開車平常約 35 分，雪天抓 1 小時。",
           "price_for2_twd": null,
           "booking": "免預約",
           "booking_url": "",
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AA%E3%83%AA%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AC%E3%83%B3%E3%82%BF%E3%82%AB%E3%83%BC%20%E6%9C%AD%E5%B9%8C%E9%A7%85%E5%89%8D%E5%BA%97",
           "site_url": "",
           "address": "",
-          "tip": "還車期限 19:00；先加滿油",
+          "tip": "還車期限 19:00；先加滿油，還完直接去藻岩山",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Do-O_Expressway_Bibai_Interchange.jpg?width=1200",
             "credit": "Yasu (talk)（Wikimedia Commons）",
@@ -1194,7 +1194,7 @@
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AD%E5%B9%8C%E3%82%82%E3%81%84%E3%82%8F%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A7%E3%82%A4%20%E5%B1%B1%E9%BA%93%E9%A7%85",
           "site_url": "",
           "address": "",
-          "tip": "大通搭市電約 20 分到「ロープウェイ入口」，再走路或搭接駁約 5 分",
+          "tip": "還車後搭地鐵到すすきの，轉市電到「ロープウェイ入口」，加走路共約 45 分",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/City_nightscape_of_Sapporo_from_Mt._Moiwa_20260703b.jpg?width=1200",
             "credit": "掬茶（Wikimedia Commons）",
@@ -1249,21 +1249,37 @@
       "area": "札幌→新千歲→桃園→台中",
       "drive_km": null,
       "drive_time": null,
-      "summary": "早上泡個湯就去機場，中午飛回台灣。",
+      "summary": "早上在飯店吃海鮮自助早餐，再去機場，中午飛回台灣。",
       "stops": [
+        {
+          "time": "06:30",
+          "name": "Vessel Inn 自助早餐",
+          "kind": "food",
+          "stay_min": 50,
+          "desc": "海鮮丼自己配，鮭魚卵吃到飽，還有湯咖哩和成吉思汗。6:00–10:00，最後入場 9:30。",
+          "price_for2_twd": null,
+          "booking": "免預約",
+          "booking_url": "",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%83%99%E3%83%83%E3%82%BB%E3%83%AB%E3%82%A4%E3%83%B3%E6%9C%AD%E5%B9%8C%E4%B8%AD%E5%B3%B6%E5%85%AC%E5%9C%92",
+          "site_url": "",
+          "address": "",
+          "tip": "早餐含在房價裡；人多會排隊，早點下樓",
+          "photo": null,
+          "links": []
+        },
         {
           "time": "08:00",
           "name": "JR 快速エアポート 札幌→新千歲",
           "kind": "transport",
           "stay_min": 45,
-          "desc": "札幌站到機場約 37–40 分。出門前可以先泡飯店大浴場，6:00 開。",
+          "desc": "札幌站到機場約 37–40 分。",
           "price_for2_twd": 498,
           "booking": "免預約",
           "booking_url": "",
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%9C%AD%E5%B9%8C%E9%A7%85%20JR%20%E5%8C%97%E6%B5%B7%E9%81%93",
           "site_url": "https://www.jrhokkaido.co.jp/",
           "address": "札幌市北區北 6 條西 4 丁目",
-          "tip": "La'Gent 到札幌站搭地鐵約 5 分，走路約 15 分",
+          "tip": "07:35 出門，地鐵中島公園站到さっぽろ約 6 分",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JR_Hokkaido733_Airport_Rapid_train_B-3203_20140921.jpg?width=1200",
             "credit": "Rsa（Wikimedia Commons）",
@@ -1279,17 +1295,17 @@
         },
         {
           "time": "09:00",
-          "name": "機場早餐＋伴手禮",
-          "kind": "food",
+          "name": "機場買伴手禮、報到",
+          "kind": "shop",
           "stay_min": 60,
-          "desc": "拉麵道場或便利商店簡單吃，順便買伴手禮。10:10 前到國際線報到。",
-          "price_for2_twd": 498,
+          "desc": "早餐在飯店吃過了，直接逛伴手禮。10:10 前到國際線報到。",
+          "price_for2_twd": null,
           "booking": "免預約",
           "booking_url": "",
           "map_url": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8D%83%E6%AD%B3%E7%A9%BA%E6%B8%AF%20%E5%9B%BD%E5%86%85%E7%B7%9A%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB",
           "site_url": "",
           "address": "",
-          "tip": "部分拉麵店 9:30–10:00 才開",
+          "tip": "",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/130725_New_Chitose_Airport_Hokkaido_Japan08s5.jpg?width=1200",
             "credit": "663highland（Wikimedia Commons）",
@@ -1664,24 +1680,24 @@
   ],
   "budget": {
     "flights_for2": 29970,
-    "stay_for2": 22876,
+    "stay_for2": 23325,
     "food_for2": [
-      18220,
-      18220
+      17722,
+      17722
     ],
     "transport_for2": [
       16928,
       16928
     ],
     "activities_for2": [
-      13792,
+      19810,
       19810
     ],
     "total_for2": [
-      101786,
-      107804
+      107755,
+      107755
     ],
-    "note": "依 12/11 的行程試算表，¥1≈NT$0.2075。低的數字是 3/14 早上不滑雪（省雪票和雪具約 NT$6,000）。機票、飯店、租車是實際訂價，吃和門票多是估的；不含購物、伴手禮和旅遊保險。"
+    "note": "依 12/11 的行程試算表，¥1≈NT$0.2075。機票、前兩間飯店和租車是實際訂價，吃、門票和最後一晚飯店是估的；不含購物、伴手禮和旅遊保險。"
   },
   "weather": {
     "high_c": 3,
@@ -1713,7 +1729,12 @@
   ],
   "prep": [
     {
-      "item": "決定 3/14 早上要不要滑雪；要滑就加購雪票",
+      "item": "訂最後一晚 Vessel Inn（含早餐、可免費取消），訂好再取消原本那間",
+      "when": "現在",
+      "url": "https://www.agoda.com/zh-tw/vessel-inn-sapporo-nakajima-park/hotel/sapporo-jp.html"
+    },
+    {
+      "item": "加購 3/14 雪票（飯店訂單裡加）",
       "when": "2 月底前",
       "url": ""
     },
@@ -1731,6 +1752,11 @@
       "item": "辦駕照日文譯本：監理站臨櫃，NT$100、約 1 小時",
       "when": "2 月底前",
       "url": "https://www.mvdis.gov.tw/"
+    },
+    {
+      "item": "打電話問宝すし 3/10 週三有沒有開（0134-23-7925，14:00 後打）；有開就訂午餐",
+      "when": "2 月初",
+      "url": ""
     },
     {
       "item": "打電話訂小樽魚真 3/10 17:45（0134-29-0259）",
