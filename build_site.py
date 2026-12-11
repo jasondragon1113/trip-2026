@@ -89,7 +89,7 @@ for p in plans:
     src = next((d for d in built if d["id"] == p["id"]), {})
     if src.get("placeholder"): p["placeholder"] = True
 hub = (ROOT / "hub-template.html").read_text(encoding="utf-8")
-hub_checked = max([d.get("checked","") for d in built if not d.get("placeholder")] or [""])
+hub_checked = max([d.get("checked","") for d in built if not d.get("placeholder") and d["id"] not in FINAL] or [""])
 final = next((d for d in built if d["id"] in FINAL), None)
 final_html = "" if not final else f'<a class="final" href="{final["id"]}.html"><img src="{final.get("cover","")}" alt="" loading="lazy"><div><span class="tag">我們決定了</span><h2>{final["name"]}　{final["dates"]["out"]}–{final["dates"]["back"]}</h2><p>{final.get("tagline","")}</p><b>打開手帳 →</b></div></a>'
 (SITE / "index.html").write_text(HEAD + hub.replace("__FINAL__", final_html).replace("__DATA__", json.dumps({"checked": hub_checked, "plans": plans}, ensure_ascii=False).replace("</", "<\\/")) + TAIL, encoding="utf-8")
@@ -130,7 +130,7 @@ for pk in picks:
     if pk["id"] == "auto_cheapest":
         pk["id"] = cheap["id"]; pk["why"] = pk["why"] or f"12 個裡兩人總花費最低。{cheap['tagline']}"
 picks = [pk for i, pk in enumerate(picks) if pk["id"] not in [q["id"] for q in picks[:i]]]
-latest = max([d.get("checked","") for d in built if not d.get("placeholder")] or [""])
+latest = max([d.get("checked","") for d in built if not d.get("placeholder") and d["id"] not in FINAL] or [""])
 hub_art = hub[hub.index('<svg class="art"'):hub.index('</svg>', hub.index('<svg class="art"'))+6]
 ctpl = (ROOT / "compare-template.html").read_text(encoding="utf-8").replace("__ART__", hub_art)
 (SITE / "compare.html").write_text(HEAD + ctpl.replace("__DATA__", json.dumps({"checked": latest, "picks": picks, "places": rows}, ensure_ascii=False).replace("</", "<\\/")) + TAIL, encoding="utf-8")

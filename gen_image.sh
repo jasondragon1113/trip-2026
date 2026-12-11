@@ -8,7 +8,7 @@ mkdir -p "$root/data/img"
 work="/private/tmp/claude-501/-Users-lujiajun-ai-projects/4d324a30-1bea-46e8-8d6c-4ad5e1dbb684/scratchpad/agyimg-$id"
 mkdir -p "$work"; cd "$work"
 touch "$work/.start"
-agy --new-project --model "Gemini 3.8 Flash (Medium)" --print-timeout 12m -p "$prompt" > "$work/log.txt" 2>&1
+agy --new-project --model "Gemini 4 Carbon (Medium)" --print-timeout 12m -p "$prompt" > "$work/log.txt" 2>&1
 # 第一次常在 timeout 前沒做完，續一次等它完成
 grep -q "NO_IMAGE_TOOL" "$work/log.txt" && { echo "NO_IMAGE_TOOL $id"; exit 2; }
 agy -c --print-timeout 12m -p "圖片生成完成了嗎？完成就回報圖片檔完整路徑；沒完成就等它完成再回報。" >> "$work/log.txt" 2>&1
