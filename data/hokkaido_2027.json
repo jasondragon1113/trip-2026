@@ -115,7 +115,7 @@
       "area": "台中→桃園→新千歲→北廣島→札幌",
       "drive_km": null,
       "drive_time": null,
-      "summary": "凌晨搭客運去桃園，早班機飛札幌；出關直接搭巴士去三井 Outlet，寄行李、吃午餐、慢慢逛，傍晚回市區吃湯咖哩、看燈。",
+      "summary": "凌晨搭客運去桃園，早班機飛札幌；出關直接搭巴士去三井 Outlet，傍晚回市區，晚上狸小路吃 ¥110 生蠔、湯咖哩，再看燈。",
       "stops": [
         {
           "time": "01:00",
@@ -261,12 +261,39 @@
           "map_url": "https://www.google.com/maps/search/?api=1&query=Bespoke%20Hotel%20Sapporo%20%E6%9C%AD%E5%B9%8C",
           "site_url": "",
           "address": "",
-          "tip": "",
+          "tip": "放好行李就去吃生蠔",
           "photo": null,
           "links": []
         },
         {
-          "time": "18:30",
+          "time": "18:10",
+          "name": "カキ小屋ルンゴカーニバル（生蠔第一攤）",
+          "kind": "food",
+          "stay_min": 50,
+          "desc": "狸小路 4 丁目的牡蠣小屋，厚岸直送生蠔一顆 ¥110，蒸牡蠣一公斤 ¥1,210。每天 12:00–22:30，無休。",
+          "price_for2_twd": 830,
+          "booking": "免預約",
+          "booking_url": "",
+          "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%82%AD%E5%B0%8F%E5%B1%8B%E3%83%AB%E3%83%B3%E3%82%B4%E3%82%AB%E3%83%BC%E3%83%8B%E3%83%90%E3%83%AB%20%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%973%E6%9D%A1%E8%A5%BF4%E4%B8%81%E7%9B%AE",
+          "site_url": "https://www.hotpepper.jp/strJ003851317/food/",
+          "address": "札幌市中央區南 3 條西 4 丁目（狸小路 4 丁目）",
+          "tip": "不能只點生蠔，要加飲料或一道菜；吃少一點留胃給湯咖哩。平日 18:00 前後比較不用排",
+          "photo": null,
+          "links": [
+            {
+              "type": "official",
+              "title": "菜單（Hot Pepper）",
+              "url": "https://www.hotpepper.jp/strJ003851317/food/"
+            },
+            {
+              "type": "blog",
+              "title": "Threads 推薦貼文",
+              "url": "https://www.threads.com/@gert0532/post/DgsBz71kgyo"
+            }
+          ]
+        },
+        {
+          "time": "19:15",
           "name": "SOUPCURRY GARAKU 札幌本店（湯咖哩）",
           "kind": "food",
           "stay_min": 60,
@@ -277,7 +304,7 @@
           "map_url": "https://www.google.com/maps/search/?api=1&query=SOUPCURRY%20GARAKU%20%E6%9C%AD%E5%B9%8C%E6%9C%AC%E5%BA%97%20%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%972%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE",
           "site_url": "https://s-garaku.com/",
           "address": "札幌市中央區南 2 條西 2-6-1 おくむらビル B1",
-          "tip": "不定休，出發前看官方 IG；一人約 ¥1,800",
+          "tip": "20:30 最後點餐，排太久就先去看燈；一人約 ¥1,800",
           "photo": {
             "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chicken_vegetable_soup_curry_%282813142985%29.jpg?width=1200",
             "credit": "pelican from Tokyo, Japan（Wikimedia Commons）",
@@ -297,7 +324,7 @@
           ]
         },
         {
-          "time": "19:45",
+          "time": "20:15",
           "name": "南一條通白色燈樹節＋狸小路",
           "kind": "sight",
           "stay_min": 60,
@@ -1415,6 +1442,23 @@
       ]
     },
     {
+      "name": "カキ小屋ルンゴカーニバル",
+      "dish": "生蠔、蒸牡蠣",
+      "price_for2_twd": 830,
+      "area": "札幌 3/9",
+      "map_url": "https://www.google.com/maps/search/?api=1&query=%E3%82%AB%E3%82%AD%E5%B0%8F%E5%B1%8B%E3%83%AB%E3%83%B3%E3%82%B4%E3%82%AB%E3%83%BC%E3%83%8B%E3%83%90%E3%83%AB%20%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8D%973%E6%9D%A1%E8%A5%BF4%E4%B8%81%E7%9B%AE",
+      "why": "厚岸生蠔一顆 ¥110，狸小路上離飯店很近",
+      "source": "https://www.threads.com/@gert0532/post/DgsBz71kgyo",
+      "photo": null,
+      "links": [
+        {
+          "type": "official",
+          "title": "菜單（Hot Pepper）",
+          "url": "https://www.hotpepper.jp/strJ003851317/food/"
+        }
+      ]
+    },
+    {
       "name": "北のグルメ",
       "dish": "海鮮丼",
       "price_for2_twd": 1245,
@@ -1717,8 +1761,8 @@
     "flights_for2": 29970,
     "stay_for2": 23325,
     "food_for2": [
-      17971,
-      17971
+      18801,
+      18801
     ],
     "transport_for2": [
       17231,
@@ -1729,8 +1773,8 @@
       19810
     ],
     "total_for2": [
-      108307,
-      108307
+      109137,
+      109137
     ],
     "note": "依 12/11 的行程試算表，¥1≈NT$0.2075。機票、前兩間飯店和租車是實際訂價，吃、門票和最後一晚飯店是估的；不含購物、伴手禮和旅遊保險。"
   },
@@ -1984,7 +2028,9 @@
     "https://tabiris.com/?p=61162",
     "https://mitsui-shopping-park.com/mop/sapporo/access/",
     "https://www.chuo-bus.co.jp/airport/",
-    "https://mitsui-shopping-park.com/mop/sapporo/info/others_info.html"
+    "https://mitsui-shopping-park.com/mop/sapporo/info/others_info.html",
+    "https://www.hotpepper.jp/strJ003851317/food/",
+    "https://www.threads.com/@gert0532/post/DgsBz71kgyo"
   ],
   "checked": "2026-12-11"
 }
